@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>GDR Unplugged</title>
+<meta name="claude:search" content="Sito vetrina di GDR Unplugged, canale YouTube italiano sui giochi di ruolo. Mostra l'ultimo video in grande, l'archivio dei video con ricerca e filtri per rubrica, le playlist e i link alla community. Nome e logo grandi in apertura, sfondo nero e grigio scuro con accenti rossi.">
+<meta name="description" content="GDR Unplugged: l'altro modo di giocare di ruolo. Tutti i video del canale: recensioni, chiacchierate, partite e interviste.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/logo.png">
+<style>
+@font-face{font-family:Anton;src:url(font/anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:400;src:url(font/barlow-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:600;src:url(font/barlow-600.woff2) format("woff2");font-display:swap}
+:root{color-scheme:dark;--nero:#000;--fondo:#171717;--bianco:#fff;--rosso:#e3000b;--rosso-chiaro:#ff3b3b;--grigio:#b8b8b8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--fondo);color:var(--bianco);font:400 17px/1.5 Barlow,Arial,sans-serif;overflow-x:clip}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,48px)}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.in{width:min(1240px,100% - 32px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:8px 20px;background:var(--rosso);color:#fff;font-weight:600;text-decoration:none}
+.btn:hover{background:#b80009}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.testa{background:var(--nero)}
+.testa .in{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;padding-block:12px}
+.testa nav{display:flex;gap:4px 24px}
+.testa nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+.testa nav a:hover{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:600px){.testa nav{gap:20px}.testa .btn{display:none}}
+</style>
+<header class="testa"><div class="in">
+  <nav aria-label="Sezioni"><a href="#video">Video</a><a href="#rubriche">Rubriche</a><a href="#community">Community</a></nav>
+  <a class="btn" href="https://www.youtube.com/@GdrUnplugged?sub_confirmation=1" target="_blank" rel="noopener">Iscriviti al canale</a>
+</div></header>
+
+<style>
+.eroe{position:relative;background:var(--nero);overflow:hidden}
+.eroe::before{content:"";position:absolute;inset:0;background:url(img/microfono.png) no-repeat left bottom/cover;opacity:.17}
+.eroe .in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:24px 56px}
+.marchio img{width:min(100%,330px);height:auto}
+.marchio h1{font-size:clamp(56px,7.6vw,102px);line-height:1;margin-top:12px;white-space:nowrap}
+.marchio h1 span{color:var(--rosso-chiaro)}
+.marchio p{margin:12px 0 0;font-size:clamp(20px,2vw,26px);line-height:1.3}
+.ultimo{display:block;text-decoration:none}
+.ultimo .foto{border:3px solid #fff}
+.ultimo:hover .foto{border-color:var(--rosso)}
+.ultimo p{margin:14px 0 2px;color:#d0d0d0}
+.ultimo strong{display:block;font-size:22px;line-height:1.25;font-weight:600}
+.foto{position:relative;aspect-ratio:16/9;background:#222;overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:cover}
+.foto .dur{position:absolute;right:6px;bottom:6px;background:#000;color:#fff;font-size:14px;font-weight:600;line-height:1;padding:5px 7px}
+.foto .play{position:absolute;inset:0;margin:auto;width:76px;height:76px;background:var(--rosso);border-radius:50%}
+.foto .play::after{content:"";position:absolute;left:30px;top:22px;border:solid transparent;border-width:16px 0 16px 24px;border-left-color:#fff}
+/* Computer: logo, nome e motto insieme sono alti quanto l'anteprima del video */
+@media(min-width:861px){
+ .eroe .in{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:auto auto;gap:0 40px;align-items:stretch;padding-block:32px 48px}
+ #ultimo{display:contents}
+ .ultimo{grid-column:2;grid-row:1/span 2;display:grid;grid-template-rows:subgrid}
+ .marchio{grid-column:1;grid-row:1;display:flex;flex-direction:column}
+ .marchio img{flex:1 1 0;height:0;min-height:0;width:100%;object-fit:contain;object-position:left center}
+ .marchio h1{font-size:min(6.6vw,87px);line-height:.95;margin-top:14px}
+ .marchio p{font-size:clamp(18px,2vw,26px);line-height:1;margin-top:14px;padding-bottom:3px}
+}
+@media(max-width:860px){
+ .eroe::before{background-size:auto 520px;background-position:left top}
+ .eroe .in{grid-template-columns:minmax(0,1fr);gap:28px;padding-block:8px 32px}
+ .marchio img{width:min(68%,300px)}
+ .marchio h1{font-size:min(15.6vw,130px)}
+ .ultimo{padding:0}
+}
+</style>
+<section class="eroe" id="inizio">
+  <div class="in">
+    <div class="marchio">
+      <img src="img/logo.png" alt="">
+      <h1>GDR<span>unplugged</span></h1>
+      <p>L'altro modo di giocare di ruolo</p>
+    </div>
+    <div id="ultimo"></div>
+  </div>
+</section>
+
+<style>
+.video{padding-block:56px 64px}
+.video .cima{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between}
+.cerca{flex:0 1 340px;font-weight:600}
+.cerca input{display:block;width:100%;min-height:48px;margin-top:4px;padding:8px 12px;border:2px solid #fff;border-radius:0;background:transparent;color:#fff;font:400 17px Barlow,Arial,sans-serif}
+.filtri{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 28px}
+.filtri button{min-height:44px;padding:6px 14px;border:2px solid #fff;background:transparent;color:#fff;font:600 16px Barlow,Arial,sans-serif;cursor:pointer}
+.filtri button:hover{background:#3a3a3a}
+.filtri button[aria-pressed=true]{background:#fff;color:#000}
+.griglia{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:32px 24px}
+.card{text-decoration:none;display:block}
+.card strong{display:block;margin-top:10px;font-weight:600;line-height:1.3;overflow-wrap:break-word}
+.card span.quando{color:var(--grigio);font-size:15px}
+.card:hover strong{text-decoration:underline;text-underline-offset:3px}
+.vuoto{font-size:20px}
+.altri{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.altri button{min-height:48px;padding:8px 20px;border:2px solid #fff;background:transparent;color:#fff;font:600 17px Barlow,Arial,sans-serif;cursor:pointer}
+.altri [hidden]{display:none}
+</style>
+<main class="in video" id="video">
+  <div class="cima">
+    <h2>Tutti i video</h2>
+    <label class="cerca" for="cerca">Cerca un gioco o un ospite<input id="cerca" type="search" autocomplete="off"></label>
+  </div>
+  <div class="filtri" id="filtri" role="group" aria-label="Filtra per rubrica"></div>
+  <div class="griglia" id="griglia" aria-live="polite"></div>
+  <div class="altri">
+    <button id="mostra" type="button" hidden>Mostra altri video</button>
+    <a class="btn" href="https://www.youtube.com/@GdrUnplugged/streams" target="_blank" rel="noopener">Archivio completo su YouTube</a>
+  </div>
+</main>
+
+<style>
+.rubriche{background:var(--rosso);color:#fff;padding-block:56px 60px}
+.rubriche ul{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));column-gap:40px}
+.rubriche a{display:block;padding:16px 0;border-top:2px solid #fff;text-decoration:none;height:100%}
+.rubriche b{display:block;font:400 26px/1.2 Anton,Impact,sans-serif}
+.rubriche a:hover b{text-decoration:underline;text-underline-offset:5px}
+</style>
+<section class="rubriche" id="rubriche">
+  <div class="in">
+    <h2>Le rubriche</h2>
+    <ul>
+      <li><a href="https://www.youtube.com/playlist?list=PL8v8kar5pSH4WBip3ySivXgOY6Jabqbj7" target="_blank" rel="noopener"><b>Chiacchiere sui GDR</b>Il podcast del canale</a></li>
+      <li><a href="https://www.youtube.com/playlist?list=PL8v8kar5pSH7btdQ_p1rJ7gjgSf2TXMyW" target="_blank" rel="noopener"><b>Guide e tutorial</b>Come funzionano i giochi e come si giocano</a></li>
+      <li><a href="https://www.youtube.com/playlist?list=PL8v8kar5pSH7nuBIZtCZCllhkv8rnLFXj" target="_blank" rel="noopener"><b>Vita da Roleplayer</b>Interviste a chi gioca di ruolo</a></li>
+      <li><a href="https://www.youtube.com/playlist?list=PL8v8kar5pSH5wZpBkt0WxCOtG3tXIOzQ-" target="_blank" rel="noopener"><b>Superclassifica</b>Giochi a confronto con gli ospiti</a></li>
+      <li><a href="https://www.youtube.com/playlist?list=PL8v8kar5pSH7EFCh3qtszAxwbdfCGTpUu" target="_blank" rel="noopener"><b>Weekly Unplugged</b>Il podcast settimanale</a></li>
+      <li><a href="https://www.youtube.com/playlist?list=PL8v8kar5pSH5Ods3XIjmYKyyeEzknuf4_" target="_blank" rel="noopener"><b>Officina GDR</b>Smontare e rimontare i giochi</a></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.comm{background:var(--nero);color:#fff;padding-block:56px 32px}
+.comm .due{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 64px}
+.comm p{max-width:52ch;margin:16px 0 24px}
+.comm ul{list-style:none;margin:0;padding:0}
+.comm li a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;padding:13px 0;border-bottom:1px solid #666;text-decoration:none}
+.comm li b{font-weight:600}
+.comm li a:hover b{text-decoration:underline}
+.comm small{display:block;margin-top:40px;font-size:15px;color:#c4c4c4}
+@media(max-width:800px){.comm .due{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="comm" id="community">
+  <div class="in">
+    <div class="due">
+      <div>
+        <h2>Vieni a parlarne con noi</h2>
+        <p>Il tuo master ti ha tradito per un drago? Senti il bisogno di qualcosa di più di D&amp;D? Esploriamo assieme il mondo del gioco di ruolo.</p>
+        <a class="btn" href="https://t.me/GDRunpluggedTelegram" target="_blank" rel="noopener">Entra nella chat Telegram</a>
+      </div>
+      <ul>
+        <li><a href="https://www.youtube.com/@GdrUnplugged" target="_blank" rel="noopener"><b>YouTube</b>@GdrUnplugged</a></li>
+        <li><a href="https://www.twitch.tv/gdrunplugged" target="_blank" rel="noopener"><b>Twitch</b>gdrunplugged</a></li>
+        <li><a href="https://www.facebook.com/GDRunplugged" target="_blank" rel="noopener"><b>Facebook</b>GDRunplugged</a></li>
+        <li><a href="https://twitter.com/GdrUnplugged" target="_blank" rel="noopener"><b>X</b>@GdrUnplugged</a></li>
+        <li><a href="https://www.tostadora.it/shop/gdrunplugged" target="_blank" rel="noopener"><b>Magliette</b>tostadora.it</a></li>
+      </ul>
+    </div>
+    <small>GDR Unplugged. I video sono ospitati su YouTube.</small>
+  </div>
+</footer>
+
+<style>
+dialog{width:min(1100px,100vw - 24px);max-width:none;padding:0;border:3px solid #fff;background:#000;color:#fff}
+dialog::backdrop{background:rgba(0,0,0,.88)}
+dialog .barra{display:flex;gap:16px;align-items:center;padding:8px 8px 8px 16px}
+dialog .barra p{flex:1;margin:0;font-weight:600;line-height:1.25}
+dialog button{min-height:44px;padding:6px 16px;border:0;background:var(--rosso);color:#fff;font:600 16px Barlow,Arial,sans-serif;cursor:pointer}
+dialog iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+</style>
+<dialog id="lettore" aria-labelledby="titolo-video">
+  <div class="barra"><p id="titolo-video"></p><button id="chiudi" type="button">Chiudi</button></div>
+  <div id="schermo"></div>
+</dialog>
+
+<script>
+{
+  // Rubriche riconosciute dal titolo: un video nuovo finisce da solo nel filtro giusto.
+  const RUBRICHE = [
+    ['Talk Vs', /^talk vs/i],
+    ['Parliamo di', /^parliamo d/i],
+    ['Come giocare', /^(come gioc|come miglior|se volessi)/i],
+    ['Recensioni', /^recensione/i],
+    ['Partite', /^giochiamo/i],
+    ['On the Road', /on the road/i],
+    ['Vita da Roleplayer', /^vita da/i]
+  ];
+  const PASSO = 12;
+  // L'anteprima su claude.ai non può incorporare YouTube: lì i video si aprono in un'altra scheda.
+  const incorpora = !/claude/i.test(location.hostname);
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+  let video = [], filtro = '', testo = '', quanti = PASSO;
+
+  const quando = v => v.data_certa
+    ? new Date(v.data.slice(0, 10) + 'T12:00:00').toLocaleDateString('it-IT', {day: 'numeric', month: 'long', year: 'numeric'}) : '';
+  const link = v => 'https://www.youtube.com/watch?v=' + encodeURIComponent(v.id);
+  const foto = (v, grande) => {
+    const base = 'https://i.ytimg.com/vi/' + encodeURIComponent(v.id) + '/';
+    const src = v.img || base + (grande ? 'maxresdefault.jpg' : 'hqdefault.jpg');
+    return `<div class="foto"><img src="${esc(src)}" data-riserva="${base}hqdefault.jpg" alt="" ${grande ? '' : 'loading="lazy"'}>${grande ? '<i class="play"></i>' : ''}${v.durata ? `<span class="dur">${esc(v.durata)}</span>` : ''}</div>`;
+  };
+
+  function disegna() {
+    const re = (RUBRICHE.find(r => r[0] === filtro) || [])[1];
+    const parole = testo.toLowerCase().split(/\s+/).filter(Boolean);
+    const lista = video.filter(v => (!re || re.test(v.titolo)) && parole.every(p => v.titolo.toLowerCase().includes(p)));
+    if (!filtro && !parole.length) lista.shift(); // l'ultimo è già in cima
+    $('griglia').innerHTML = lista.slice(0, quanti).map(v =>
+      `<a class="card" href="${link(v)}" data-id="${esc(v.id)}" target="_blank" rel="noopener">${foto(v)}<strong>${esc(v.titolo)}</strong><span class="quando">${quando(v)}</span></a>`
+    ).join('') || '<p class="vuoto">Nessun video trovato qui. Prova con un\'altra parola o guarda l\'archivio su YouTube.</p>';
+    $('mostra').hidden = lista.length <= quanti;
+    $('filtri').innerHTML = ['', ...RUBRICHE.filter(r => video.some(v => r[1].test(v.titolo))).map(r => r[0])]
+      .map(n => `<button type="button" data-f="${n}" aria-pressed="${n === filtro}">${n || 'Tutti'}</button>`).join('');
+  }
+
+  function apri(e) {
+    const a = e.target.closest('a[data-id]');
+    if (!a || !incorpora || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    const v = video.find(x => x.id === a.dataset.id);
+    $('titolo-video').textContent = v.titolo;
+    $('schermo').innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.id)}?autoplay=1&rel=0" title="${esc(v.titolo)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+    $('lettore').showModal();
+  }
+
+  // Se YouTube non ha la copertina grande, usa quella normale.
+  const riserva = e => {
+    const i = e.target;
+    if (i.tagName === 'IMG' && i.dataset.riserva && i.src !== i.dataset.riserva && (e.type === 'error' || i.naturalWidth <= 120)) i.src = i.dataset.riserva;
+  };
+  document.addEventListener('error', riserva, true);
+  document.addEventListener('load', riserva, true);
+  document.addEventListener('click', apri);
+  $('chiudi').onclick = () => $('lettore').close();
+  $('lettore').addEventListener('close', () => $('schermo').textContent = '');
+  $('lettore').addEventListener('click', e => { if (e.target === $('lettore')) $('lettore').close(); });
+  $('filtri').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    filtro = b.dataset.f; quanti = PASSO; disegna();
+    $('filtri').querySelector('[aria-pressed=true]').focus();
+  });
+  $('cerca').addEventListener('input', e => { testo = e.target.value; quanti = PASSO; disegna(); });
+  $('mostra').onclick = () => { quanti += PASSO; disegna(); };
+
+  fetch('videos.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw r.status; return r.json(); }).then(d => {
+    video = d;
+    const v = d[0];
+    $('ultimo').innerHTML = `<a class="ultimo" href="${link(v)}" data-id="${esc(v.id)}" target="_blank" rel="noopener">${foto(v, true)}<div><p>Ultimo video${quando(v) ? ', ' + quando(v) : ''}</p><strong>${esc(v.titolo)}</strong></div></a>`;
+    disegna();
+  }).catch(() => { $('griglia').innerHTML = '<p class="vuoto">I video non si sono caricati. Ricarica la pagina o guardali su YouTube.</p>'; });
+}
+</script>
+</body>
+</html>
