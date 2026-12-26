@@ -105,16 +105,16 @@
  },
  {
   "id": "v7OeXlDguAE",
-  "titolo": "COSA COMPRARE A LUCCA COMICS AND GAMES 26 - COMPLETE EDITION!",
-  "data": "2026-10-28",
-  "data_certa": false,
+  "titolo": "COSA COMPRARE A LUCCA COMICS AND GAMES 26 - COMPLETE EDITION! ",
+  "data": "2026-10-29T11:54:43+00:00",
+  "data_certa": true,
   "durata": "1:08:47"
  },
  {
   "id": "8CNzm9qahXY",
   "titolo": "Guida acquisti Lucca Comics 2026: Cosa non puoi perderti (Parte1!?)",
-  "data": "2026-10-27",
-  "data_certa": false,
+  "data": "2026-10-28T10:50:13+00:00",
+  "data_certa": true,
   "durata": "43:41"
  },
  {
@@ -130,20 +130,6 @@
   "data": "2026-10-20",
   "data_certa": false,
   "durata": "1:07:32"
- },
- {
-  "id": "VUXpjHv4P2A",
-  "titolo": "On the Road: COMBO FESTIVAL MILANO WALK TOUR",
-  "data": "2026-10-14",
-  "data_certa": false,
-  "durata": "20:53"
- },
- {
-  "id": "e7q1y32U3R0",
-  "titolo": "On the Road: COMBO FESTIVAL MILANO Giorno #1",
-  "data": "2026-10-13",
-  "data_certa": false,
-  "durata": "14:17"
  },
  {
   "id": "4ywofrDKaHk",
@@ -167,11 +153,25 @@
   "durata": "50:36"
  },
  {
+  "id": "VUXpjHv4P2A",
+  "titolo": "On the Road: COMBO FESTIVAL MILANO WALK TOUR",
+  "data": "2026-10-05T09:56:40+00:00",
+  "data_certa": true,
+  "durata": "20:53"
+ },
+ {
   "id": "BtUdIx_V2cs",
   "titolo": "Vita da Roleplayer - Giacomo di IL TAVOLO GREZZO",
   "data": "2026-10-04",
   "data_certa": false,
   "durata": "1:21:09"
+ },
+ {
+  "id": "e7q1y32U3R0",
+  "titolo": "On the Road: COMBO FESTIVAL MILANO Giorno #1",
+  "data": "2026-10-03T22:42:42+00:00",
+  "data_certa": true,
+  "durata": "14:17"
  },
  {
   "id": "m1uQ4CaMBfM",
@@ -203,72 +203,78 @@
  },
  {
   "id": "1yQuaMazL-A",
-  "titolo": "On the Road: DUNGEON STORE a GENOVA",
-  "data": "2026-09-12",
-  "data_certa": false,
+  "titolo": "On the Road: DUNGEON STORE a GENOVA ",
+  "data": "2026-09-12T15:10:21+00:00",
+  "data_certa": true,
   "durata": "10:57"
  },
  {
   "id": "BY2P7EIyNtA",
   "titolo": "On the Road: COMICSCORNER a GENOVA è una SORPRESA che non ti aspetti",
-  "data": "2026-09-11",
-  "data_certa": false,
+  "data": "2026-09-11T22:44:36+00:00",
+  "data_certa": true,
   "durata": "7:16"
  },
  {
   "id": "1ys46syDuYI",
   "titolo": "On the Road: GNOCCOCON GIORNO 2",
-  "data": "2026-09-10",
-  "data_certa": false,
+  "data": "2026-08-31T22:04:13+00:00",
+  "data_certa": true,
   "durata": "19:00"
  },
  {
   "id": "HKZBNsk-lmc",
   "titolo": "On the Road: Gnoccocon Giorno 1",
-  "data": "2026-09-09",
-  "data_certa": false,
+  "data": "2026-08-30T00:50:17+00:00",
+  "data_certa": true,
   "durata": "32:01"
  },
  {
   "id": "qYOtiFyqt1g",
   "titolo": "On the Road: Scopriamo STRATAGEMMA e i suoi tesori nascosti - FIRENZE",
-  "data": "2026-07-20",
-  "data_certa": false,
+  "data": "2026-07-18T17:05:09+00:00",
+  "data_certa": true,
   "durata": "15:04"
  },
  {
   "id": "I3tUWjGWenU",
   "titolo": "Parliamo di QUAL È IL MIGLIOR GDR IN SOLITARIO 2026? - HIGHLIGHTS",
-  "data": "2026-07-10",
-  "data_certa": false,
+  "data": "2026-07-10T10:47:29+00:00",
+  "data_certa": true,
   "durata": "26:34"
+ },
+ {
+  "id": "d0pkDQiz0bY",
+  "titolo": "Weeky Unplugged - A scatti verso il futuro",
+  "data": "2026-06-08T10:23:32+00:00",
+  "data_certa": true
  },
  {
   "id": "-DjnUViCQD8",
   "titolo": "Come giocare a CBR+PNK - Consigli per fare il MASTER - HIGHLIGHTS",
-  "data": "2026-05-15",
-  "data_certa": false,
+  "data": "2026-05-06T13:05:44+00:00",
+  "data_certa": true,
   "durata": "20:25"
  },
  {
   "id": "8JGh0nO6i0c",
   "titolo": "Parliamo di ATLAS RECKONING - Il miglior gioco di robot che non potrete mai giocare - HIGHLIGHTS",
-  "data": "2026-05-10",
-  "data_certa": false,
+  "data": "2026-05-05T09:08:27+00:00",
+  "data_certa": true,
   "durata": "37:24"
  },
  {
   "id": "-yLyIp5qsbA",
   "titolo": "Parliamo di... NEVER TELL ME THE ODDS",
-  "data": "2026-04-15",
-  "data_certa": false,
+  "data": "2026-04-24T00:28:11+00:00",
+  "data_certa": true,
   "durata": "31:00"
  },
  {
   "id": "aNq0s_tO30s",
-  "titolo": "Come migliorare Dungeons and dragons: Ambientazioni minimali - HIGHLIGHTS",
-  "data": "2026-03-15",
-  "data_certa": false,
+  "titolo": "Come migliorare Dungeons and dragons: Ambientazioni minimali - HIGHLIGHTS ",
+  "data": "2026-03-24T11:32:48+00:00",
+  "data_certa": true,
   "durata": "5:33"
  },
  {
