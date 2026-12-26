@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Contatti GDR Unplugged</title>
+<meta name="claude:search" content="Pagina dei contatti di GDR Unplugged, canale italiano sui giochi di ruolo: chat Telegram, email con pulsante per copiarla e link ai social. Sfondo nero e grigio scuro con accenti rossi.">
+<meta name="description" content="Contatta GDR Unplugged: chat Telegram, email e social del canale.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/logo.png">
+<style>
+@font-face{font-family:Anton;src:url(font/anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:400;src:url(font/barlow-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:600;src:url(font/barlow-600.woff2) format("woff2");font-display:swap}
+:root{color-scheme:dark;--nero:#000;--fondo:#171717;--bianco:#fff;--rosso:#e3000b;--rosso-chiaro:#ff3b3b;--grigio:#b8b8b8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--fondo);color:var(--bianco);font:400 17px/1.5 Barlow,Arial,sans-serif;overflow-x:clip}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,48px)}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.in{width:min(1240px,100% - 32px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:8px 20px;background:var(--rosso);color:#fff;font-weight:600;text-decoration:none}
+.btn:hover{background:#b80009}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.testa{background:var(--nero)}
+.testa .in{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;padding-block:12px}
+.testa nav{display:flex;gap:4px 24px}
+.testa nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+.testa nav a[aria-current],.testa nav a:hover{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:600px){.testa nav{gap:20px}.testa .btn{display:none}}
+</style>
+<header class="testa"><div class="in">
+  <nav aria-label="Sezioni"><a href="index.html">Home</a><a href="index.html#video">Video</a><a href="contatti.html" aria-current="page">Contatti</a></nav>
+  <a class="btn" href="https://www.youtube.com/@GdrUnplugged?sub_confirmation=1" target="_blank" rel="noopener">Iscriviti al canale</a>
+</div></header>
+
+<style>
+.apri{position:relative;background:var(--nero);overflow:hidden}
+.apri::before{content:"";position:absolute;inset:0;background:url(img/microfono.png) no-repeat left bottom/cover;opacity:.17}
+.apri .in{position:relative;display:flex;align-items:center;gap:32px;padding-block:24px 48px}
+.apri img{width:clamp(110px,20vw,230px);height:auto;flex:none}
+.apri h1{font-size:clamp(48px,9vw,102px)}
+.apri p{margin:10px 0 0;font-size:clamp(18px,2vw,24px);line-height:1.35;max-width:34ch}
+@media(max-width:600px){.apri .in{gap:18px;padding-block:12px 32px}}
+</style>
+<section class="apri"><div class="in">
+  <a href="index.html" aria-label="Torna alla home di GDR Unplugged"><img src="img/logo.png" alt=""></a>
+  <div><h1>Contatti</h1><p>Vuoi parlare di giochi di ruolo, proporre un tema o venire ospite? Scrivici.</p></div>
+</div></section>
+
+<style>
+.vie{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.vie section{padding:48px max(16px,calc((100vw - 1240px)/2)) 52px}
+.vie section+section{padding-left:48px;background:#2b2b2b}
+.vie .tg{background:var(--rosso);padding-right:48px}
+.vie p{margin:12px 0 24px;max-width:44ch}
+.vie .btn{border:0;font:600 17px Barlow,Arial,sans-serif;cursor:pointer}
+.vie .tg .btn{background:#fff;color:#000}
+.vie .tg .btn:hover{background:#e4e4e4}
+.posta{display:block;font-size:clamp(20px,2.4vw,28px);font-weight:600;margin:12px 0 24px;overflow-wrap:anywhere}
+@media(max-width:800px){.vie{grid-template-columns:minmax(0,1fr)}.vie section,.vie section+section,.vie .tg{padding:36px 16px 40px}}
+</style>
+<main>
+<div class="vie">
+  <section class="tg">
+    <h2>Chat Telegram</h2>
+    <p>Il posto più veloce per parlare con noi e con la community.</p>
+    <a class="btn" href="https://t.me/GDRunpluggedTelegram" target="_blank" rel="noopener">Entra nella chat</a>
+  </section>
+  <section>
+    <h2>Email</h2>
+    <a class="posta" id="posta">gdrunplugged [chiocciola] gmail.com</a>
+    <button class="btn" id="copia" type="button">Copia l'indirizzo</button>
+  </section>
+</div>
+
+<style>
+.social{padding-block:52px 64px}
+.social ul{list-style:none;margin:24px 0 0;padding:0;border-top:2px solid #fff}
+.social a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 150px;gap:4px 24px;align-items:baseline;padding:16px 0;border-bottom:1px solid #666;text-decoration:none}
+.social b{font:400 28px/1.2 Anton,Impact,sans-serif}
+.social span{color:#d0d0d0}
+.social em{font-style:normal;font-weight:600;text-align:right}
+.social a:hover b{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:600px){.social a{grid-template-columns:minmax(0,1fr) auto}.social span{grid-row:2;grid-column:1/-1}}
+</style>
+<section class="in social">
+  <h2>Social</h2>
+  <ul>
+      <li><a href="https://www.youtube.com/@GdrUnplugged" target="_blank" rel="noopener"><b>YouTube</b><span>Tutti i video e le live</span><em>@GdrUnplugged</em></a></li>
+      <li><a href="https://www.twitch.tv/gdrunplugged" target="_blank" rel="noopener"><b>Twitch</b><span>Le dirette</span><em>gdrunplugged</em></a></li>
+      <li><a href="https://www.facebook.com/GDRunplugged" target="_blank" rel="noopener"><b>Facebook</b><span>La pagina del canale</span><em>GDRunplugged</em></a></li>
+      <li><a href="https://twitter.com/GdrUnplugged" target="_blank" rel="noopener"><b>X</b><span>Il profilo del canale</span><em>@GdrUnplugged</em></a></li>
+      <li><a href="https://www.tostadora.it/shop/gdrunplugged" target="_blank" rel="noopener"><b>Magliette</b><span>Il negozio per sostenere il canale</span><em>tostadora.it</em></a></li>
+  </ul>
+</section>
+</main>
+
+<script>
+{
+  // Indirizzo composto qui per renderlo meno facile da raccogliere ai robot dello spam.
+  const mail = ['gdrunplugged', 'gmail.com'].join('@');
+  const a = document.getElementById('posta'), b = document.getElementById('copia');
+  a.textContent = mail; a.href = 'mailto:' + mail;
+  b.onclick = async () => {
+    try { await navigator.clipboard.writeText(mail); b.textContent = 'Indirizzo copiato'; }
+    catch { getSelection().selectAllChildren(a); b.textContent = 'Selezionato: ora copialo'; }
+    setTimeout(() => b.textContent = "Copia l'indirizzo", 2500);
+  };
+}
+</script>
+</body>
+</html>
