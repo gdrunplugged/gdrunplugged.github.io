@@ -2,6 +2,7 @@
 Lo esegue GitHub da solo: non serve lanciarlo a mano."""
 import json
 import sys
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -13,6 +14,20 @@ PLAYLIST = [
     "PL8v8kar5pSH4WBip3ySivXgOY6Jabqbj7",   # podcast "Chiacchiere sui GDR"
 ]
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
+
+
+def scarica(url, attese=(0, 10, 30, 60)):
+    """YouTube a volte risponde con un errore temporaneo: riprova con calma."""
+    for i, attesa in enumerate(attese):
+        time.sleep(attesa)
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "gdrunplugged.github.io (aggiornamento elenco video)"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except Exception as err:
+            print("tentativo", i + 1, err)
+            if i == len(attese) - 1:
+                raise
 
 
 def leggi(xml):
@@ -41,9 +56,7 @@ def main():
     letti = 0
     for p in PLAYLIST:
         try:
-            req = urllib.request.Request(FEED + p, headers={"User-Agent": "Mozilla/5.0"})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                nuovi = list(leggi(r.read()))
+            nuovi = list(leggi(scarica(FEED + p)))
             video = unisci(video, nuovi)
             letti += 1
             print(p, len(nuovi), "video")
